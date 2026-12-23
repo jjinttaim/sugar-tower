@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugar Tower: a card game about the sugar in drinks</title>
+<meta name="description" content="Sugar Tower is a print-and-play card game for 2 to 5 players. Play a drink onto the tower, add up its sugar cubes, and don't let the tower pass 20.">
+<meta name="theme-color" content="#F6F1FD">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sugar Tower: a card game about the sugar in drinks">
+<meta property="og:description" content="Play a drink onto the tower and add up its sugar cubes. Go over 20 and the tower falls!">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/demo.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the main content</a>
+<div class="page">
+
+<header class="site-header">
+  <a class="brand" href="#top"><img src="assets/cube-happy.svg" alt="" width="54" height="54"><span>Sugar Tower</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#how">How to play</a>
+    <a href="#try">Try it</a>
+    <a href="#cards">Cards</a>
+    <a href="#facts">Sugar facts</a>
+    <a class="btn btn--white btn--small" href="#print">Print the cards</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ========== hero ========== -->
+<section id="top" class="block block--lemon hero">
+  <div class="hero__text">
+    <p class="chip">A card game about the sugar in drinks</p>
+    <h1>How many sugar cubes are in your drink?</h1>
+    <p class="hero__lead">Play a drink onto the tower and add up its sugar cubes. Go over 20 and the tower falls! The first player to run out of cards wins.</p>
+    <div class="hero__actions">
+      <a class="btn" href="#print">Print the cards</a>
+      <a class="text-link" href="#how">See how to play</a>
+    </div>
+    <ul class="chips" role="list">
+      <li class="chip">2 to 5 players</li>
+      <li class="chip">44 cards</li>
+      <li class="chip">Print at home</li>
+    </ul>
+  </div>
+  <div class="hero__art">
+    <img src="assets/hero-cards.svg" width="812" height="540" fetchpriority="high"
+         alt="Three Sugar Tower cards. The Cola card is turned over and shows 10 sugar cubes.">
+  </div>
+</section>
+
+<!-- ========== don't let the tower pass 20 ========== -->
+<section class="block count" aria-labelledby="count-title">
+  <div class="intro">
+    <h2 id="count-title">Don't let the tower pass 20</h2>
+    <p>Every drink card has sugar cubes on its other side. Each card you play adds its cubes to the tower in the middle of the table.</p>
+  </div>
+  <div class="panels">
+    <div class="panel panel--safe">
+      <h3>20 or less? Safe!</h3>
+      <div class="sum" role="img" aria-label="Sports Drink with 5 sugar cubes, plus Peach Iced Tea with 8, plus Sparkling Juice with 7, makes 20.">
+        <div class="sum__cards">
+          <div class="sum__card"><img src="assets/cards/back/sports-drink.svg" alt="" width="300" height="428" loading="lazy"><div class="sum__n">5</div></div>
+          <div class="sum__op">+</div>
+          <div class="sum__card"><img src="assets/cards/back/peach-iced-tea.svg" alt="" width="300" height="428" loading="lazy"><div class="sum__n">8</div></div>
+          <div class="sum__op">+</div>
+          <div class="sum__card"><img src="assets/cards/back/sparkling-juice.svg" alt="" width="300" height="428" loading="lazy"><div class="sum__n">7</div></div>
+        </div>
+        <div class="sum__result">
+          <div class="sum__op">=</div>
+          <div class="sum__total">20</div>
+        </div>
+      </div>
+      <p>5 + 8 + 7 = 20. The tower is still standing, so the next player goes.</p>
+    </div>
+    <div class="panel panel--crash">
+      <h3>Over 20? Crash!</h3>
+      <div class="sum" role="img" aria-label="A tower of 20, plus Lemon Tea with 3 sugar cubes, makes 23.">
+        <div class="sum__cards">
+          <div class="sum__total">20</div>
+          <div class="sum__op">+</div>
+          <div class="sum__card sum__card--tilted"><img src="assets/cards/back/lemon-tea.svg" alt="" width="300" height="428" loading="lazy"><div class="sum__n">3</div></div>
+        </div>
+        <div class="sum__result">
+          <div class="sum__op">=</div>
+          <div class="sum__total sum__total--over">23</div>
+        </div>
+      </div>
+      <p>20 + 3 = 23. The tower falls. You draw 2 cards and a new tower starts from 0.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== how to play ========== -->
+<section id="how" class="block block--mint how" aria-labelledby="how-title">
+  <h2 id="how-title">How to play</h2>
+  <ol class="tile-grid" role="list">
+    <li class="tile step">
+      <div class="step__n" aria-hidden="true">1</div>
+      <h3>Deal 5 cards each</h3>
+      <p>Hold your cards so the drinks face you. Everyone else can see your sugar cubes, but you can't!</p>
+    </li>
+    <li class="tile step">
+      <div class="step__n" aria-hidden="true">2</div>
+      <h3>Play 1 card</h3>
+      <p>On your turn, put a card on the tower with its sugar cubes showing. Add them up and say the total out loud.</p>
+    </li>
+    <li class="tile step">
+      <div class="step__n" aria-hidden="true">3</div>
+      <h3>Over 20? Crash!</h3>
+      <p>If the total goes over 20, the tower falls. You draw 2 cards, and the next player starts a new tower from 0.</p>
+    </li>
+    <li class="tile step">
+      <div class="step__n" aria-hidden="true">4</div>
+      <h3>No cards left? You win!</h3>
+      <p>The first player to play every card in their hand wins the game.</p>
+    </li>
+  </ol>
+  <p class="how__note">The youngest player goes first, and play goes to the left. You have to play a card on every turn. Special cards and Zero drinks add 0 sugar cubes.</p>
+</section>
+
+<!-- ========== try a tower: the mini game (js/demo.js) ========== -->
+<section id="try" class="block block--pink try" aria-labelledby="try-title" data-demo>
+  <div class="try__top">
+    <div class="try__intro">
+      <h2 id="try-title">Try a tower</h2>
+      <p>These six drinks are your hand. Tap a drink to play it and see its sugar cubes. Can you play five drinks without going over 20?</p>
+    </div>
+    <div class="tile score">
+      <div class="score__label">Sugar cubes on the tower</div>
+      <div class="score__total" aria-live="polite" aria-atomic="true"><span data-total>0</span><small>out of 20</small></div>
+      <div class="meter" aria-hidden="true"><div class="meter__fill" data-meter></div></div>
+    </div>
+  </div>
+  <noscript><p>This mini game needs JavaScript. You can still see every card further down the page.</p></noscript>
+  <div class="hand">
+    <button class="hand-card" type="button" data-name="Cola" data-cubes="10" aria-label="Play Cola">
+      <span class="flip"><span class="flip__card">
+        <img src="assets/cards/front/cola.svg" alt="" width="300" height="428" loading="lazy">
+        <img class="flip__back" src="assets/cards/back/cola.svg" alt="" width="300" height="428" loading="lazy">
+      </span></span>
+      <span class="hand-card__name">Cola</span>
+    </button>
+    <button class="hand-card" type="button" data-name="Sports Drink" data-cubes="5" aria-label="Play Sports Drink">
+      <span class="flip"><span class="flip__card">
+        <img src="assets/cards/front/sports-drink.svg" alt="" width="300" height="428" loading="lazy">
+        <img class="flip__back" src="assets/cards/back/sports-drink.svg" alt="" width="300" height="428" loading="lazy">
+      </span></span>
+      <span class="hand-card__name">Sports Drink</span>
+    </button>
+    <button class="hand-card" type="button" data-name="Orange Juice" data-cubes="10" aria-label="Play Orange Juice">
+      <span class="flip"><span class="flip__card">
+        <img src="assets/cards/front/orange-juice.svg" alt="" width="300" height="428" loading="lazy">
+        <img class="flip__back" src="assets/cards/back/orange-juice.svg" alt="" width="300" height="428" loading="lazy">
+      </span></span>
+      <span class="hand-card__name">Orange Juice</span>
+    </button>
+    <button class="hand-card" type="button" data-name="Lemon Tea" data-cubes="3" aria-label="Play Lemon Tea">
+      <span class="flip"><span class="flip__card">
+        <img src="assets/cards/front/lemon-tea.svg" alt="" width="300" height="428" loading="lazy">
+        <img class="flip__back" src="assets/cards/back/lemon-tea.svg" alt="" width="300" height="428" loading="lazy">
+      </span></span>
+      <span class="hand-card__name">Lemon Tea</span>
+    </button>
+    <button class="hand-card" type="button" data-name="Zero Cola" data-cubes="0" aria-label="Play Zero Cola">
+      <span class="flip"><span class="flip__card">
+        <img src="assets/cards/front/zero-cola.svg" alt="" width="300" height="428" loading="lazy">
+        <img class="flip__back" src="assets/cards/back/zero-cola.svg" alt="" width="300" height="428" loading="lazy">
+      </span></span>
+      <span class="hand-card__name">Zero Cola</span>
+    </button>
+    <button class="hand-card" type="button" data-name="Homemade Iced Tea" data-cubes="1" aria-label="Play Homemade Iced Tea">
+      <span class="flip"><span class="flip__card">
+        <img src="assets/cards/front/homemade-iced-tea.svg" alt="" width="300" height="428" loading="lazy">
+        <img class="flip__back" src="assets/cards/back/homemade-iced-tea.svg" alt="" width="300" height="428" loading="lazy">
+      </span></span>
+      <span class="hand-card__name">Homemade Iced Tea</span>
+    </button>
+  </div>
+  <div class="try__bottom">
+    <div class="try__message" aria-live="polite">
+      <p data-message="start">Tap a drink to put it on the tower.</p>
+      <p data-message="going" hidden>The tower is standing. Which drink is safe to add next?</p>
+      <p data-message="crash" hidden>Crash! The tower went over 20. Cola and Orange Juice have 10 sugar cubes each.</p>
+      <p data-message="win" hidden>You did it! Five drinks, 19 sugar cubes, and the tower is still standing.</p>
+    </div>
+    <button class="btn btn--white btn--reset" type="button" data-reset>Start again</button>
+  </div>
+</section>
+
+<!-- ========== meet the cards ========== -->
+<section id="cards" class="block cards" aria-labelledby="cards-title">
+  <div class="intro">
+    <h2 id="cards-title">Meet the cards</h2>
+    <p>There are 44 cards in the game: 32 drink cards and 12 special cards.</p>
+  </div>
+  <div class="subhead">
+    <h3>16 drinks, 2 cards of each</h3>
+    <p>Can you guess how many sugar cubes each drink has? The answer is on the other side of the card.</p>
+  </div>
+  <ul class="drink-grid" role="list">
+    <li><img src="assets/cards/front/lemonade.svg" alt="" width="300" height="428" loading="lazy"><p>Lemonade</p></li>
+    <li><img src="assets/cards/front/cola.svg" alt="" width="300" height="428" loading="lazy"><p>Cola</p></li>
+    <li><img src="assets/cards/front/orange-juice.svg" alt="" width="300" height="428" loading="lazy"><p>Orange Juice</p></li>
+    <li><img src="assets/cards/front/peach-iced-tea.svg" alt="" width="300" height="428" loading="lazy"><p>Peach Iced Tea</p></li>
+    <li><img src="assets/cards/front/ginger-ale.svg" alt="" width="300" height="428" loading="lazy"><p>Ginger Ale</p></li>
+    <li><img src="assets/cards/front/chocolate-soy-milk.svg" alt="" width="300" height="428" loading="lazy"><p>Chocolate Soy Milk</p></li>
+    <li><img src="assets/cards/front/sparkling-juice.svg" alt="" width="300" height="428" loading="lazy"><p>Sparkling Juice</p></li>
+    <li><img src="assets/cards/front/honey-green-tea.svg" alt="" width="300" height="428" loading="lazy"><p>Honey Green Tea</p></li>
+    <li><img src="assets/cards/front/sports-drink.svg" alt="" width="300" height="428" loading="lazy"><p>Sports Drink</p></li>
+    <li><img src="assets/cards/front/vitamin-drink.svg" alt="" width="300" height="428" loading="lazy"><p>Vitamin Drink</p></li>
+    <li><img src="assets/cards/front/lemon-tea.svg" alt="" width="300" height="428" loading="lazy"><p>Lemon Tea</p></li>
+    <li><img src="assets/cards/front/homemade-iced-tea.svg" alt="" width="300" height="428" loading="lazy"><p>Homemade Iced Tea</p></li>
+    <li><img src="assets/cards/front/zero-cola.svg" alt="" width="300" height="428" loading="lazy"><p>Zero Cola</p></li>
+    <li><img src="assets/cards/front/zero-lemon-soda.svg" alt="" width="300" height="428" loading="lazy"><p>Zero Lemon Soda</p></li>
+    <li><img src="assets/cards/front/zero-iced-tea.svg" alt="" width="300" height="428" loading="lazy"><p>Zero Iced Tea</p></li>
+    <li><img src="assets/cards/front/zero-sports-drink.svg" alt="" width="300" height="428" loading="lazy"><p>Zero Sports Drink</p></li>
+  </ul>
+  <div class="subhead subhead--second">
+    <h3>3 special cards, 4 of each</h3>
+    <p>Special cards add 0 sugar cubes, so they are safe to play on a tall tower.</p>
+  </div>
+  <ul class="special-grid" role="list">
+    <li class="tile special">
+      <img src="assets/cards/special/skip.svg" alt="" width="300" height="428" loading="lazy">
+      <div class="special__text"><h4>SKIP</h4><p>The next player skips a turn.</p></div>
+    </li>
+    <li class="tile special">
+      <img src="assets/cards/special/reverse.svg" alt="" width="300" height="428" loading="lazy">
+      <div class="special__text"><h4>REVERSE</h4><p>Play goes the other way.</p></div>
+    </li>
+    <li class="tile special">
+      <img src="assets/cards/special/refill.svg" alt="" width="300" height="428" loading="lazy">
+      <div class="special__text"><h4>REFILL</h4><p>The next player draws 2 cards and skips a turn.</p></div>
+    </li>
+  </ul>
+</section>
+
+<!-- ========== sugar facts ========== -->
+<section id="facts" class="block block--sky facts" aria-labelledby="facts-title">
+  <h2 id="facts-title">Sugar facts from the game</h2>
+  <ul class="tile-grid" role="list">
+    <li class="tile fact"><div class="fact__big">4 grams</div><p>One sugar cube stands for about 4 grams of sugar. That is 1&nbsp;teaspoon.</p></li>
+    <li class="tile fact"><div class="fact__big">10 cubes</div><p>A can of cola (355&nbsp;ml) has about 10 sugar cubes.</p></li>
+    <li class="tile fact"><div class="fact__big">Juice too</div><p>The same amount of orange juice has about 10 sugar cubes as well.</p></li>
+    <li class="tile fact"><div class="fact__big">0 cubes</div><p>Zero drinks taste sweet with 0 sugar cubes. Water is still the best everyday drink.</p></li>
+  </ul>
+  <p class="sources">Sugar amounts are for 355&nbsp;ml of each drink, rounded to whole cubes. Sources: Harvard T.H. Chan School of Public Health, &ldquo;How Sweet Is It?&rdquo;; World Health Organization, guideline on non-sugar sweeteners (2023).</p>
+</section>
+
+<!-- ========== print and play ========== -->
+<section id="print" class="block block--lilac print" aria-labelledby="print-title">
+  <div class="print__text">
+    <h2 id="print-title">Print and play</h2>
+    <p>All 44 cards fit on 5 sheets of A4 paper, printed on both sides. Cut them out and you are ready to play.</p>
+    <ul class="ticks" role="list">
+      <li>32 drink cards: 16 drinks, 2 of each</li>
+      <li>12 special cards: SKIP, REVERSE and REFILL, 4 of each</li>
+      <li>For 2 to 5 players</li>
+    </ul>
+    <div class="print__action">
+      <a class="btn" href="print/sugar-tower-cards-a4.pdf">Get the print sheets (PDF)</a>
+      <p class="print__hint">Print at 100% (actual size) on both sides, and flip on the long edge.</p>
+    </div>
+  </div>
+  <div class="print__art">
+    <img src="assets/print-sheets.svg" alt="Two printed sheets with nine cards on each" width="360" height="310" loading="lazy">
+  </div>
+</section>
+
+</main>
+
+<footer class="block site-footer">
+  <div class="site-footer__about">
+    <div class="site-footer__brand"><img src="assets/cube-smile.svg" alt="" width="54" height="54" loading="lazy"><span>Sugar Tower</span></div>
+    <p>A card game about the sugar in drinks.</p>
+  </div>
+  <nav aria-label="Footer">
+    <a href="#how">How to play</a>
+    <a href="#try">Try it</a>
+    <a href="#cards">Cards</a>
+    <a href="#facts">Sugar facts</a>
+    <a href="#print">Print</a>
+  </nav>
+</footer>
+
+</div>
+</body>
+</html>
